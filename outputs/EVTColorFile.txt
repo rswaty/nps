@@ -1,0 +1,10 @@
+7126,219,140,37,255,Inter-Mountain Basins Montane Sagebrush Steppe
+9016,100,100,100,255,Rocky Mountain Alpine Bedrock and Scree
+7050,163,240,219,255,Rocky Mountain Lodgepole Pine Forest
+7055,236,252,204,255,Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland
+7166,0,51,0,255,Middle Rocky Mountain Montane Douglas-fir Forest and Woodland
+9018,100,100,100,255,Rocky Mountain Cliff Canyon and Massive Bedrock
+7056,236,252,204,255,Rocky Mountain Subalpine Mesic-Wet Spruce-Fir Forest and Woodland
+9019,73,171,186,255,Rocky Mountain Lower Montane-Foothill Riparian Woodland
+7145,255,163,82,255,Rocky Mountain Subalpine-Montane Mesic Meadow
+7046,191,255,233,255,Northern Rocky Mountain Subalpine Woodland and Parkland

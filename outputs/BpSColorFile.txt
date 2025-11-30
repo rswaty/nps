@@ -1,0 +1,10 @@
+704,230,0,169,255,Inter-Mountain Basins Montane Sagebrush Steppe
+715,214,112,0,255,Middle Rocky Mountain Montane Douglas-fir Forest and Woodland
+689,255,170,0,255,Northern Rocky Mountain Subalpine Woodland and Parkland
+709,93,43,29,255,Rocky Mountain Alpine Turf
+411,78,78,78,255,Rocky Mountain Alpine/Montane Sparsely Vegetated Systems
+686,255,255,115,255,Rocky Mountain Aspen Forest and Woodland
+712,123,124,93,255,Rocky Mountain Montane Riparian Systems
+693,211,255,190,255,Rocky Mountain Subalpine Dry-Mesic Spruce-Fir Forest and Woodland
+694,56,168,0,255,Rocky Mountain Subalpine Mesic-Wet Spruce-Fir Forest and Woodland
+713,49,165,167,255,Rocky Mountain Subalpine/Upper Montane Riparian Systems
